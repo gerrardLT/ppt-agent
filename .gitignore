@@ -1,0 +1,63 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+
+# 环境与配置
+.env
+
+# 数据库
+data/
+
+# 日志
+logs/
+
+# 输出文件
+output/
+
+# 检查点
+checkpoints/
+*.json
+!frontend/package.json
+!frontend/tsconfig.json
+!frontend/package-lock.json
+
+# 前端构建
+node_modules/
+frontend/node_modules/
+frontend/dist/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+
+# OS
+Thumbs.db
+.DS_Store
+
+# 测试截图（不应出现在根目录）
+[0-9][0-9]_*.png
+screenshot_*.png
+test_*.png
+
+# 根目录禁止临时脚本
+test_*.py
+_check_*.py
+_quick_*.py
+_run_*.py
+_test_*.py
+trigger_*.py
+submit_*.py
+e2e_*.py
+
+# 临时文件
+tmp_*.txt
+tmp_*.md
+
+# 上传文件目录
+uploads/
+
+# pytest 缓存
+.pytest_cache/
