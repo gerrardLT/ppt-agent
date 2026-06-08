@@ -126,6 +126,15 @@ async def create_brand(
     return result
 
 
+@router.get("/brands/{brand_id}")
+async def get_brand(brand_id: str):
+    """获取品牌配置"""
+    brand_data = await db.get_brand(brand_id)
+    if not brand_data:
+        raise HTTPException(status_code=404, detail="品牌不存在")
+    return brand_data
+
+
 # ── PPT 生成 ─────────────────────────────────────────────
 
 
